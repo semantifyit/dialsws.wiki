@@ -1,2 +1,2 @@
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-sa.png" alt="CC-BY-SA" width=80>
-This wiki is created by Umutcan Simsek as supporting material for his doctoral dissertation Service-driven Goal-oriented Dialog Systems
+This wiki is created by Umutcan Simsek and Thibault Gerrier as supporting material for the doctoral dissertation Service-driven Goal-oriented Dialog Systems
